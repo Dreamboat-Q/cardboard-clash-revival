@@ -2,7 +2,7 @@
 
 停服手游《纸盒大乱斗》（`com.netease.zhoff`）的非官方离线保存项目：Windows 上通过桌面启动器 + 雷电模拟器 14 运行离线 Android 客户端，1 名玩家与 23 名电脑对手完成单机吃鸡流程。
 
-> 非官方、非商业粉丝保存项目，与网易及原开发团队无关。本仓库只放离线化说明、构建/启动配置与文档，不包含原版 APK、原版音频/美术资源或成品安装包；成品安装包见 [Releases](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases)（最新 v1.5.0），源码仓库仍不存放原版资源与基线 APK。
+> 非官方、非商业粉丝保存项目，与网易及原开发团队无关。本仓库只放离线化说明、构建/启动配置与文档，不包含原版 APK、原版音频/美术资源或成品安装包；成品安装包见 [Releases](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases)（最新 v1.6.0），源码仓库仍不存放原版资源与基线 APK。
 
 ## 同类项目参考
 
@@ -10,10 +10,17 @@
 - [Cynthia-wlan9509/offline-game-revival](https://github.com/Cynthia-wlan9509/offline-game-revival)：停服手游离线化工具集 / 流程与资料提取。
 - [MobileGamesPreservationProject/Unofficial-JPB-Offline-Server-Emulator](https://github.com/MobileGamesPreservationProject/Unofficial-JPB-Offline-Server-Emulator)：手游本地服务端保存项目。
 
-## 当前状态（2026-12-25 · v1.5.0）
+## 当前状态（2026-12-25 · v1.6.0）
 
-- **v1.5.0 下载**：Windows 桌面完整包 [cardboard-clash-1.5.0-desktop.zip](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.5.0/cardboard-clash-1.5.0-desktop.zip)，Android 离线客户端 [cardboard-clash-offline-1.5.0.apk](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.5.0/cardboard-clash-offline-1.5.0.apk)。
-- **伤害统一只削 10%（v1.5.0）**：撤掉 v1.4.0 过狠的 0.30 / 0.32 / 0.36 倍率，所有武器、技能和电脑伤害统一 `×0.9`，空手拳头（501）保持 `×1.0` 不削；最大生命、护甲、护盾仍为原版数值，未改过。普通休闲局实测电脑互射单发 20～31，不再是三级枪打无甲只掉 10～12、谁都打不死谁的情况。
+- **v1.6.0 下载**：Windows 桌面完整包 [cardboard-clash-1.6.0-desktop.zip](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.6.0/cardboard-clash-1.6.0-desktop.zip)，Android 离线客户端 [cardboard-clash-offline-1.6.0.apk](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.6.0/cardboard-clash-offline-1.6.0.apk)，校验值 [SHA256SUMS-v1.6.0.txt](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.6.0/SHA256SUMS-v1.6.0.txt)。
+- **排位结算真正记分并持久化（v1.6.0）**：每局 24 人按两两 Elo 结算，本人和同场 23 名电脑的排位分、场次、胜场写进本地社区存档；排行榜与头像资料同步刷新。实测连打两局：首局第 6 名 1000→1009.45、天梯 1722→1500；第二局第 14 名 1009.45→1007.37、天梯 1500→1503、场次 2；重启后数据保留。
+- **排位结算页与星级段位（v1.6.0）**：去掉金币和淘汰/排名/总奖励，保留顶部评价与底部“本场排名 / 本场淘汰数”，中间三行显示「排位分 ±N」「天梯排名 ↑/↓N 名 第 M」「当前段位 青铜5 1星 升星/掉星/不变」；1000 分=青铜5 1星，每 20 分 1 星，每小段 5 星，6 大段。
+- **恢复并拉长结算演出（v1.6.0）**：最后击杀后留 2 秒停顿；原版胜利动画保留并拉长到约 2.5 秒，再进结算标题卡与结算面板。
+- **霰弹枪开火即出弹（v1.6.0）**：401～407 首轮不再等 0.227 秒，按开火当帧直接飞出；日志实测 `LOCAL SHOTGUN TIMING 401 ... 0.0`。
+- **毒圈休整与主画面圈特效（v1.6.0）**：每圈缩完停 8 秒再开下一圈，实测日志 `LOCAL CIRCLE REST 0 8.0 NEXT_IN 8.0`；重建原版安全区白圈与缩圈预告圈实体，实测主画面完整显示安全区大圈与边缘紫色裂纹，右上角显示“本轮缩圈已结束 N 秒后下一圈”。
+- **伪装模型池扩充（v1.6.0）**：在盒子/路灯/树之外加入 3 个原版跟班宠物、3 个设施、11 种可变形地面道具、13 个原版英雄模型，共 33 种外观；护士猫、榴莲狗、喇叭鸟也分别接入护士/榴莲/喇叭跟班技能。
+- **全部单人生效被动接入（v1.6.0）**：补齐瞄准加伤、爆炸射击、环绕龟壳、汉堡大亨、跟随宠物、臭屁大王、子弹变大、灵巧闪避、探测草丛、魔法口袋等；原版护花使者需队友分摊，不进单人池。实测日志已出现自动汉堡回血、龟壳护盾、跟随宠物回血、爆炸/臭屁云等触发记录。
+- **AI 昵称与难度校准（v1.6.0）**：3000 个固定昵称优先使用原版 `PaperBoxer` 2017 条原版昵称再补 983 条不重复昵称；Easy/Normal/Hard/Ultra 各 750 人，收紧高难度瞄准误差；实测把反应间隔压到 0.16～1.10 秒会让 24 人在第一圈前团灭，已回调到 v1.5 对局节奏基线（首圈结束仍约 15 人存活），不改血量、伤害和武器冷却。- **伤害统一只削 10%（v1.5.0）**：撤掉 v1.4.0 过狠的 0.30 / 0.32 / 0.36 倍率，所有武器、技能和电脑伤害统一 `×0.9`，空手拳头（501）保持 `×1.0` 不削；最大生命、护甲、护盾仍为原版数值，未改过。普通休闲局实测电脑互射单发 20～31，不再是三级枪打无甲只掉 10～12、谁都打不死谁的情况。
 - **经验恢复原版死亡爆球（v1.5.0）**：删除把经验球压成 1～2 个的改动，恢复原版按死亡等级掉落的经验球表（1 级 5 个 30 + 2 个 60，2 级 7 + 3，3 级 9 + 4……）；不存在命中或击杀直接加经验的附加逻辑。普通休闲局实测 2 级电脑死亡掉落 7 个 90001（30 经验）加 3 个 90002（60 经验）。死亡仍然只掉死者实际持有的武器、防具和道具。
 - **跳伞 / 落地不用再松开 WASD（v1.5.0）**：落地进入可移动状态后每 0.07 秒把仍按住的 WASD 方向重新送给原版摇杆，按住方向键跳伞、落地后可以直接继续跑；小飞机驾驶阶段跳过，不会覆盖小飞机移动。
 - **主画面恢复两个圈（v1.5.0）**：修复安全区世界特效被错误释放/重建后主画面完全不显示圈的问题；现在保留原版 `ToxicCircleManager` 在对局世界创建的两个特效并持续同步位置与半径，主画面可以直接看到安全区圈和紫色缩圈预告圈，不再只靠小地图或屏幕边缘提示。缩圈快测探针和普通 24 人休闲局观战都实测主画面出现完整白圈与紫色裂纹圈。顶部绿色“安全区：圈内 / 距圈边 xx 米”和人物旁边“◆ 安全区”文字已全部删除，只保留原版右上角倒计时和圈特效。
@@ -40,9 +47,9 @@
 ## 下载
 
 - 最新版：<https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/latest>
-- v1.5.0 Windows 桌面完整包（启动器 + 离线客户端 + 说明，约 238 MB）：<https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.5.0/cardboard-clash-1.5.0-desktop.zip>
-- v1.5.0 Android 离线客户端 APK（276 MB，供桌面启动器或雷电模拟器安装）：<https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.5.0/cardboard-clash-offline-1.5.0.apk>
-- v1.5.0 SHA256 校验值：<https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.5.0/SHA256SUMS-v1.5.0.txt>
+- v1.6.0 Windows 桌面完整包（启动器 + 离线客户端 + 说明，约 237 MB）：<https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.6.0/cardboard-clash-1.6.0-desktop.zip>
+- v1.6.0 Android 离线客户端 APK（276 MB，供桌面启动器或雷电模拟器安装）：<https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.6.0/cardboard-clash-offline-1.6.0.apk>
+- v1.6.0 SHA256 校验值：<https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.6.0/SHA256SUMS-v1.6.0.txt>
 - 历史版本下载见 [Releases](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases)。每次发布新版本都会同步更新本仓库的 Release 与下载链接。
 
 ## 操作
@@ -54,21 +61,20 @@
 | 拾取 / 换枪 / 道具 | 靠近自动拾取；武器满槽时点原生“替换”卡（替换主武器、保留副武器）；道具和技能可在雷电模拟器按键设置里绑定 |
 | 退出战斗 | 右上齿轮（或小地图旁齿轮）→ 退出战斗 → 确定 |
 
-## 本版核查（v1.5.0）
+## 本版核查（v1.6.0）
 
-- 缩圈：快测探针（8 米安全圈 → 4 米 → 2 米）与普通 24 人休闲局观战均实测主画面出现完整安全区白圈和紫色裂纹预告圈，圈外角色显示“你正处于限制圈外!”；自定义顶部安全区文字与人物旁标记已不再创建。
-- 训练场：走到东侧球场拾取 10007 防毒面具，道具栏显示“抗毒 / 回血 / 加速”；空手捡 203 进主槽，再捡 403 进副槽且不切枪；主 203 + 副 403 靠近 303 弹出“替换”卡，点击后主槽变 303、副槽保持 403、旧主武器 203 掉落在 33.7,-49.8 附近。
-- 普通休闲局：`LOCAL GUN HIT` 单发 20～31（0.9 倍率）；2 级电脑死亡掉落 7 个 90001 + 3 个 90002；缩圈阶段 0→1→2 倒计时与圈体正常，无 Traceback。
-- 按住方向键跨跳伞/落地：落地后在可移动状态每 0.07 秒重放仍按住的 WASD 向量，飞机驾驶阶段不覆盖。
-- 最终包：Python 2.7 预编译通过；APK v1/v2/v3 签名验证通过，versionCode 10305、versionName 1.5（原清单等长限制，Release/tag 为 v1.5.0），APK 276,098,823 字节，SHA256 `c96bee38df44b77ff3209659b30cd4aa3a23d2704f818e8076e0733fea22a0a6`；桌面包 ZIP 249,965,983 字节，SHA256 `e853b35236d6fb8672ed95836424774cbcfe22a1a73ff43929ab6d8ca5eab34f`。
-
+- 排位两局实测：`LOCAL COMMUNITY MATCH RECORDED`、`LOCAL RANK SETTLED`、`LOCAL RESULT PANEL` 正常输出；结算面板显示 `排位分 ±N / 天梯排名 ↑↓N名 第M / 当前段位 青铜5 1星`、底部 `排名 / 本场淘汰数`；排行榜与头像资料（场次 2、平均名次 6.0 / 14）刷新并持久化。
+- 缩圈实测：`LOCAL CIRCLE REST 0 8.0`、`LOCAL CIRCLE FX READY 10000 True 10001 True`；截屏确认主画面右侧出现完整安全区大圈，毒区边缘显示紫色裂纹，右上角显示休整倒计时。
+- 霰弹枪实测：`LOCAL SHOTGUN TIMING 401 1 0.227 0.227 0.0`、`LOCAL SHOTGUN TIMING 403 2 ... 0.0`，首轮延迟 0。
+- 节奏实测：最终包单人排位挂机，第一圈结束 15 人存活（v1.5 基线约 14 人）；未出现第一圈前团灭。
+- 最终包：Python 2.7 编译通过（脚本 970,659 字节，SHA256 `83fe795da6e00705606cf4b6cc226cc5dae8c6e74e42fab1a99f663d386035bf`）；APK v1/v2/v3 签名验证通过，versionCode 10316、versionName 1.6，276,131,591 字节，SHA256 `eb21913d0a4ce606908c91347adf9965382559d3fd7dd637f127282625f6e4e1`；桌面包 ZIP 248,768,177 字节，SHA256 `7cdf42fd61c4097193eb14a96e1fb94cde9b8d2ea8d827a64b69da85611b4781`。
 ## 本地工程结构
 
 ```
 handover-20261117/stable/   离线本地逻辑（大厅、武器图鉴、社区、AI、枪械、物资、缩圈、训练场、桌面输入桥等）
 handover-20261117/tools/    UI 图集/背景/徽章/风轨/道具文字生成与图集注入脚本
 handover-20261117/rebuild.py 替换合并脚本并重签名的构建脚本
-desktop/1.5/                Windows 交付包 v1.5.0（启动器 exe、APK、热键、README）
+desktop/1.6/                Windows 交付包 v1.6.0（启动器 exe、APK、热键、README）
 launcher-src/               C# 桌面启动器源码
 scripts/rebuild.py          构建脚本副本（不含基线 APK / 私钥 / 原版资源）
 ```
@@ -76,7 +82,7 @@ scripts/rebuild.py          构建脚本副本（不含基线 APK / 私钥 / 原
 ## 已知事项
 
 - 目前仍由雷电模拟器 14 承载 Android 客户端，尚未重写为独立 PC 引擎。
-- 帧率实测平均 56.5 帧、多数时间接近 60，但缩圈切换瞬间仍可能短暂掉到 32～39 帧，后续版本继续优化。
+- 帧率实测多在 47～67 帧波动，缩圈切换和多人混战瞬间仍可能短暂掉帧，后续版本继续优化。
 - 跑测时临时开启的“全极难电脑”观察开关已经清除，发行版默认四档混合。
 - 音效资源齐全、事件名已修正，但未逐项人工听辨全部武器/道具/设施音效。
 - 原始服务端、官方账号、云存档和联网功能未恢复。
