@@ -4,13 +4,19 @@
 
 > 非官方、非商业粉丝保存项目，与网易及原开发团队无关。本仓库只放离线化说明、构建/启动配置与文档，不包含原版 APK、原版音频/美术资源或成品安装包；成品安装包见 [Releases](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases)（最新 v1.7.2），源码仓库仍不存放原版资源与基线 APK。
 
+## 封存状态（2026-12-26）
+
+- **v1.7.2 为本项目最终封存版**。本地工程、雷电模拟器、Android SDK 与临时目录已全部清理；以后想玩请直接从 [Release v1.7.2](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/tag/v1.7.2) 下载。
+- 完整可恢复归档（全部源码、工具、反编译工作区、构建基线 APK、原版参考客户端、签名密钥、日志与测试证据）保存在私有归档仓库 `Dreamboat-Q/cardboard-clash-revival-archive` 的 Release `archive-v1.7.2`，后续需要继续修改时从该归档下载恢复即可。
+- 本公开仓库只保留说明、更新记录、启动器相关配置与公开成品 Release；原始客户端与素材未取得公开再发行许可，不放入公开仓库。
+
 ## 同类项目参考
 
 - [p3maker/ff7fs-pc](https://github.com/p3maker/ff7fs-pc)：FF7 The First Soldier 离线保存，Android 游戏跑在模拟器里，本地服务端替代官方服务，一键启动器。
 - [Cynthia-wlan9509/offline-game-revival](https://github.com/Cynthia-wlan9509/offline-game-revival)：停服手游离线化工具集 / 流程与资料提取。
 - [MobileGamesPreservationProject/Unofficial-JPB-Offline-Server-Emulator](https://github.com/MobileGamesPreservationProject/Unofficial-JPB-Offline-Server-Emulator)：手游本地服务端保存项目。
 
-## 当前状态（2026-12-26 · v1.7.2）
+## 当前状态（2026-12-26 · v1.7.2 · 已封存）
 
 - **v1.7.2 下载**：Windows 桌面完整包 [cardboard-clash-1.7.2-desktop.zip](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.7.2/cardboard-clash-1.7.2-desktop.zip)，Android 离线客户端 [cardboard-clash-offline-1.7.2.apk](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.7.2/cardboard-clash-offline-1.7.2.apk)，校验值 [SHA256SUMS-v1.7.2.txt](https://github.com/Dreamboat-Q/cardboard-clash-revival/releases/download/v1.7.2/SHA256SUMS-v1.7.2.txt)。
 - **图鉴图标全部补齐**：被动图鉴 25 个升级被动 + 13 个角色固定天赋全部有统一贴纸风圆章图标；武器图鉴中加特林、黑板擦、伸缩拳、歪脖子树、街角路灯改用 3D 物件图标，4 件四级特殊防具和 3 张跟班召唤卡同样使用 3D 模型观感图标；新武器图标不再借用平底锅等旧图。
