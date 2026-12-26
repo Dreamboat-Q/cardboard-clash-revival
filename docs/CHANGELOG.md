@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-26 · v1.7.2 封存
+
+- v1.7.2 定为最终封存版；本地工程、雷电模拟器、Android SDK 与临时目录已清理，公开成品保留在 Release v1.7.2。
+- 完整源码、构建基线、签名密钥、原始交接包、日志与测试证据归档到私有仓库 `Dreamboat-Q/cardboard-clash-revival-archive` 的 Release `archive-v1.7.2`；恢复与重建步骤见该仓库 README。
+
 ## 2026-12-26 · v1.7.2
 
 ### 图鉴图标补齐
